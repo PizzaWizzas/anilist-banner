@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg"
      width="900"
-     height="336">
+     height="480">
 
 <text x="450"
       y="105"
@@ -8,7 +8,7 @@
       fill="#b0b0b0"
       font-size="18"
       font-family="monospace">
-October 2026
+November 2026
 </text>
 
 <line x1="40"
@@ -23,27 +23,45 @@ October 2026
       fill="white"
       font-size="18"
       font-family="monospace">
-    1. The Apothecary Diaries
+    1. Akame ga Kill!
 </text>
 <text x="40" y="218"
       fill="white"
       font-size="18"
       font-family="monospace">
-    2. You and I Are Polar Opposites Season 2
+    2. Blue Box
+</text>
+<text x="40" y="266"
+      fill="white"
+      font-size="18"
+      font-family="monospace">
+    3. Food Wars! The Fourth Plate
+</text>
+<text x="40" y="314"
+      fill="white"
+      font-size="18"
+      font-family="monospace">
+    4. The Apothecary Diaries Season 2
+</text>
+<text x="40" y="362"
+      fill="white"
+      font-size="18"
+      font-family="monospace">
+    5. Food Wars! The Fifth Plate
 </text>
 <line x1="40"
-      y1="276"
+      y1="420"
       x2="860"
-      y2="276"
+      y2="420"
       stroke="#d878cb"
       stroke-width="2"/>
 
 <text x="40"
-      y="311"
+      y="455"
       fill="#b0b0b0"
       font-size="18"
       font-family="monospace">
-    Total Completed: 2
+    Total Completed: 5
 </text>
 
 
