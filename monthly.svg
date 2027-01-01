@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg"
      width="900"
-     height="480">
+     height="432">
 
 <text x="450"
       y="105"
@@ -8,7 +8,7 @@
       fill="#b0b0b0"
       font-size="18"
       font-family="monospace">
-November 2026
+December 2026
 </text>
 
 <line x1="40"
@@ -23,45 +23,39 @@ November 2026
       fill="white"
       font-size="18"
       font-family="monospace">
-    1. Akame ga Kill!
+    1. Soul Eater
 </text>
 <text x="40" y="218"
       fill="white"
       font-size="18"
       font-family="monospace">
-    2. Blue Box
+    2. The Ramparts of Ice Season 2
 </text>
 <text x="40" y="266"
       fill="white"
       font-size="18"
       font-family="monospace">
-    3. Food Wars! The Fourth Plate
+    3. The Apothecary Diaries Season 3
 </text>
 <text x="40" y="314"
       fill="white"
       font-size="18"
       font-family="monospace">
-    4. The Apothecary Diaries Season 2
-</text>
-<text x="40" y="362"
-      fill="white"
-      font-size="18"
-      font-family="monospace">
-    5. Food Wars! The Fifth Plate
+    4. Blue Box Season 2
 </text>
 <line x1="40"
-      y1="420"
+      y1="372"
       x2="860"
-      y2="420"
+      y2="372"
       stroke="#3DB4F2"
       stroke-width="2"/>
 
 <text x="40"
-      y="455"
+      y="407"
       fill="#b0b0b0"
       font-size="18"
       font-family="monospace">
-    Total Completed: 5
+    Total Completed: 4
 </text>
 
 
